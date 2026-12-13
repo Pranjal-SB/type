@@ -20,7 +20,7 @@ anyhow = "1.0"
 crossterm = "0.29"
 # 8.2 stable, not the 9.0 release candidate: a data-loss guard is the last
 # place to take an RC.
-notify = "8.2"
+notify = "9.0"
 ratatui = "0.30.2"
 # `default-features = false` drops `unicode_lines`, which would make `U+000B`,
 # `U+000C`, `U+0085`, `U+2028` and `U+2029` line breaks. That is Unicode Annex
