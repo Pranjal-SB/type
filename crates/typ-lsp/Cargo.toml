@@ -26,7 +26,7 @@ libc = "0.2"
 # Four features, not two: CreateJobObjectW is gated on Win32_Security for its
 # SECURITY_ATTRIBUTES argument, and JOBOBJECT_EXTENDED_LIMIT_INFORMATION on
 # Win32_System_Threading for the IO_COUNTERS it embeds.
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Security",
     "Win32_System_JobObjects",
@@ -50,7 +50,7 @@ serde_json.workspace = true
 libc = "0.2"
 
 [target.'cfg(windows)'.dev-dependencies]
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_System_Threading",
 ] }
